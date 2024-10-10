@@ -1,4 +1,4 @@
-<h2> - Wat heb je vandaag gedaan? </h2>
+<h2> - Wat heb ik vandaag gedaan? </h2>
 
 Vandaag heb ik deelgenomen aan de Sprint planning voor Sprint 2. Tijdens de planning zijn we gestart met het voorbereiden van onze opdracht voor de nieuwe sprint. We hebben kennisgemaakt met de opdrachtgever en uitleg gekregen over de opdracht. Ik heb vervolgens de leertaak geforkt, een nieuw Project Board aangemaakt op GitHub, en de belangrijke momenten en taken van de sprint daarin opgenomen. Ook heb ik een project gekozen en samen met mijn squad de briefing voorbereid.
 
