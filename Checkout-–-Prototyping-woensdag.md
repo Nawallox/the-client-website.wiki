@@ -6,4 +6,4 @@ Vandaag heb ik gewerkt aan de prototyping fase van ons project. Ik ben begonnen 
 
 Hoe een sitemap helpt om de structuur van een website visueel te maken en hoe belangrijk het is om een overzicht te hebben voordat je begint met wireframes.
 Het maken van een wireframe, zodat je goed kunt plannen hoe gebruikers door verschillende schermen navigeren.
-Een breakdown schets te maken om een ontwerp in code te vertalen door de benodigde HTML-elementen en CSS-technieken te bedenken.
+En een breakdown schets te maken om een ontwerp in code te vertalen door de benodigde HTML-elementen en CSS-technieken te bedenken.
