@@ -1,4 +1,4 @@
-<h2> Beschrijf de 3 code conventies van [vandaag](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-conventies.md) in je Learning Journal. </h2>
+<h2> Beschrijf de 3 code conventies van vandaag in je Learning Journal. </h2>
 
 Geef je HTML ademruimte: Zorg ervoor dat je HTML-code goed ingesprongen en overzichtelijk is. Dit betekent dat je altijd met 4 spaties of tabs inspringt. Door witruimte toe te voegen, maak je het makkelijker om je code te lezen en aanpassingen te doen. Blok-elementen moeten op een nieuwe regel beginnen, terwijl inline-elementen op dezelfde regel kunnen blijven.
 
