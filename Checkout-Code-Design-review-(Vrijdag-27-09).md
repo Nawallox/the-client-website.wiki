@@ -7,4 +7,5 @@ Ik heb de layout en structuur van mijn webpagina nagekeken en geëvalueerd aan d
 Een code/design review uitgevoerd waarin ik de indeling en structuur heb verbeterd voor de leesbaarheid.
 
 https://validator.w3.org/
+
 https://github.com/Nawallox/the-client-website/issues/6
